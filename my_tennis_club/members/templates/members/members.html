@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Members</h1>
+
+<table border="1">
+<tr>
+<th>ID</th>
+<th>Firstname</th>
+<th>Lastname</th>
+<th>Update</th>
+<th>Delete</th>
+</tr>
+
+{% for x in mymembers %}
+<tr>
+<td>{{ x.id }}</td>
+<td>{{ x.firstname }}</td>
+<td>{{ x.lastname }}</td>
+
+<td><a href="update/{{ x.id }}">Update</a></td>
+<td><a href="delete/{{ x.id }}">Delete</a></td>
+
+</tr>
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="add/">Add member</a>
+
+</body>
+</html>
